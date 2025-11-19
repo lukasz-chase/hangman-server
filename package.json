@@ -2,10 +2,11 @@
   "name": "hangman-server",
   "version": "1.0.0",
   "description": "",
-  "main": "index.ts",
+  "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npx ts-node --transpile-only index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
     "dev": "nodemon index.ts"
   },
   "keywords": [],
@@ -15,12 +16,13 @@
     "dotenv": "^16.0.3",
     "express": "^4.18.2",
     "nanoid": "^3.3.4",
-    "nodemon": "^2.0.21",
-    "socket.io": "^4.6.1",
-    "ts-node": "^10.9.1"
+    "socket.io": "^4.6.1"
   },
   "devDependencies": {
     "@types/express": "^4.17.17",
+    "@types/node": "^20.0.0",
+    "nodemon": "^2.0.21",
+    "ts-node": "^10.9.1",
     "typescript": "^5.0.2"
   }
 }
